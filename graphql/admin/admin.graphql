@@ -1,0 +1,16 @@
+type Admin {
+  centerID: String!
+  password: String!
+  lat: Float!
+  lng: Float!
+  centerName: String!
+}
+
+type Query {
+  admins: [Admin!]
+  admin(centerID: String!, password: String!): Admin
+}
+
+type Mutation {
+  addAdmin(centerID: String!, password: String!, lat: Float!, lng: Float!, centerName: String!): Admin
+}
